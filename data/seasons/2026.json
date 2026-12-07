@@ -47,10 +47,10 @@
             "jolpica_id": "piastri",
             "career": {
                 "wins": 9,
-                "podiums": 30,
+                "podiums": 31,
                 "poles": 15,
-                "starts": 92,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 93,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "NOR": {
@@ -67,8 +67,8 @@
                 "podiums": 51,
                 "poles": 36,
                 "championships": 1,
-                "starts": 174,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 175,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "VER": {
@@ -81,12 +81,12 @@
             "debut_year": 2015,
             "jolpica_id": "max_verstappen",
             "career": {
-                "wins": 75,
-                "podiums": 140,
+                "wins": 76,
+                "podiums": 141,
                 "poles": 68,
                 "championships": 4,
-                "starts": 255,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 256,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "RUS": {
@@ -102,8 +102,8 @@
                 "wins": 8,
                 "podiums": 33,
                 "poles": 21,
-                "starts": 174,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 175,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "LEC": {
@@ -119,8 +119,8 @@
                 "wins": 9,
                 "podiums": 56,
                 "poles": 35,
-                "starts": 195,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 196,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "HAM": {
@@ -137,8 +137,8 @@
                 "wins": 106,
                 "podiums": 209,
                 "poles": 120,
-                "starts": 402,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 403,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "ANT": {
@@ -152,10 +152,10 @@
             "jolpica_id": "antonelli",
             "career": {
                 "wins": 10,
-                "podiums": 20,
+                "podiums": 21,
                 "poles": 11,
-                "starts": 46,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 47,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "ALB": {
@@ -171,8 +171,8 @@
                 "wins": 0,
                 "podiums": 2,
                 "poles": 1,
-                "starts": 151,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 152,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "HAD": {
@@ -187,9 +187,9 @@
             "career": {
                 "wins": 0,
                 "podiums": 4,
-                "poles": 3,
-                "starts": 43,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "poles": 4,
+                "starts": 44,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "HUL": {
@@ -205,8 +205,8 @@
                 "wins": 0,
                 "podiums": 1,
                 "poles": 1,
-                "starts": 276,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 277,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "STR": {
@@ -222,8 +222,8 @@
                 "wins": 0,
                 "podiums": 3,
                 "poles": 1,
-                "starts": 213,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 214,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "SAI": {
@@ -239,8 +239,8 @@
                 "wins": 4,
                 "podiums": 29,
                 "poles": 11,
-                "starts": 254,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 255,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "LAW": {
@@ -256,8 +256,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 57,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 58,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "ALO": {
@@ -274,8 +274,8 @@
                 "wins": 32,
                 "podiums": 106,
                 "poles": 23,
-                "starts": 450,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 451,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "OCO": {
@@ -308,8 +308,8 @@
                 "wins": 1,
                 "podiums": 5,
                 "poles": 1,
-                "starts": 200,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 201,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "BOR": {
@@ -325,8 +325,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 46,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 47,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "BEA": {
@@ -342,8 +342,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 49,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 50,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "COL": {
@@ -359,8 +359,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 49,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 50,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "PER": {
@@ -376,8 +376,8 @@
                 "wins": 6,
                 "podiums": 39,
                 "poles": 4,
-                "starts": 305,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 306,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "BOT": {
@@ -393,8 +393,8 @@
                 "wins": 10,
                 "podiums": 67,
                 "poles": 19,
-                "starts": 269,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 270,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "LIN": {
@@ -410,8 +410,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 22,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 23,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "TSU": {
@@ -461,8 +461,8 @@
                 "wins": 0,
                 "podiums": 0,
                 "poles": 0,
-                "starts": 3,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "starts": 4,
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         }
     },
@@ -477,9 +477,9 @@
             "palmares": {
                 "championships": 9,
                 "wins": 202,
-                "podiums": 553,
+                "podiums": 554,
                 "first_race_year": 1968,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "Red Bull Racing": {
@@ -491,10 +491,10 @@
             "jolpica_id": "red_bull",
             "palmares": {
                 "championships": 6,
-                "wins": 134,
-                "podiums": 313,
+                "wins": 135,
+                "podiums": 314,
                 "first_race_year": 2005,
-                "updated_at": "2026-11-22T18:09:39.251458+00:00"
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "Mercedes": {
@@ -507,9 +507,9 @@
             "palmares": {
                 "championships": 8,
                 "wins": 144,
-                "podiums": 336,
+                "podiums": 337,
                 "first_race_year": 1954,
-                "updated_at": "2026-11-30T17:43:30.350172+00:00"
+                "updated_at": "2026-12-07T17:50:35.531207+00:00"
             }
         },
         "Ferrari": {
